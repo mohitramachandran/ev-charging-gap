@@ -1,0 +1,15 @@
+case,districts_short,sum_of_gaps_GW
+"default (Bass, build)",42,0.31
+electric fleet: curve: linear,27,0.16
+electric fleet: curve: gompertz,41,0.28
+electric fleet: curve: logistic,57,0.41
+"electric fleet: Bass, ceiling 90%",42,0.3
+electric fleet: exit rate 7.5%,51,0.36
+electric fleet: exit rate 11%,34,0.26
+electric fleet: market 2.6 million,30,0.21
+plug-in hybrids: low,36,0.27
+plug-in hybrids: high,51,0.36
+AFIR at 1.1 kW per electric car,27,0.17
+build pace halved,83,0.6
+build pace +50%,27,0.18
+no new chargers (frozen),173,1.37

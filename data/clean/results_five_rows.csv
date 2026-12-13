@@ -1,0 +1,6 @@
+row,need_GW,supply_GW,coverage_x,districts_short,%_of_electric_cars_in_short_districts,sum_of_gaps_GW,of_them_HQ_flagged
+1 today,3.54,9.46,2.67,5,3.8,0.02,1
+"2 2030 frozen, v1",9.04,9.46,1.05,173,56.9,1.37,5
+"3 2030 build, v1 (HEADLINE)",9.04,16.62,1.84,42,14.1,0.31,1
+"4 2030 frozen, v2",9.04,9.46,1.05,174,55.3,1.36,5
+"5 2030 build, v2",9.04,16.62,1.84,44,14.9,0.29,1
