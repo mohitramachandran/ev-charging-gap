@@ -1,5 +1,6 @@
 # Germany's charging gap in 2030
 
+**Live site:** https://mohitramachandran.github.io/ev-charging-gap/
 Does Germany have enough public charging power for the electric cars it expects in 2030, and in which of its 399 districts does it fall short?
 
 **Answer in one line.** Nationally there is enough (9.5 GW installed against a 9.0 GW need in 2030), but if chargers keep being added at the pace of the last 12 months, 42 of 399 districts still fall below the EU benchmark, 25 of them in Bavaria, Baden-Wuerttemberg and Hesse. Across the sensitivities the range is 27 to 83 districts.
