@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "districts": 399,
+  "central_case": "2030, build, split v1",
+  "afir_kw_per_electric_car": 1.3,
+  "afir_kw_per_plugin_hybrid": 0.8,
+  "nll_2030_reference_gw": 12.5,
+  "sources": "Sources: KBA FZ1.2, Bundesnetzagentur Ladesaeulenregister (Dec 2026), BKG VG250; own calculations."
+ },
+ "five_rows": [
+  {
+   "row": "1 today",
+   "need_GW": 3.54,
+   "supply_GW": 9.46,
+   "coverage_x": 2.67,
+   "districts_short": 5,
+   "pct_cars_in_short_districts": 3.8,
+   "sum_of_gaps_GW": 0.02,
+   "of_them_HQ_flagged": 1
+  },
+  {
+   "row": "2 2030 frozen, v1",
+   "need_GW": 9.04,
+   "supply_GW": 9.46,
+   "coverage_x": 1.05,
+   "districts_short": 173,
+   "pct_cars_in_short_districts": 56.9,
+   "sum_of_gaps_GW": 1.37,
+   "of_them_HQ_flagged": 5
+  },
+  {
+   "row": "3 2030 build, v1 (HEADLINE)",
+   "need_GW": 9.04,
+   "supply_GW": 16.62,
+   "coverage_x": 1.84,
+   "districts_short": 42,
+   "pct_cars_in_short_districts": 14.1,
+   "sum_of_gaps_GW": 0.31,
+   "of_them_HQ_flagged": 1
+  },
+  {
+   "row": "4 2030 frozen, v2",
+   "need_GW": 9.04,
+   "supply_GW": 9.46,
+   "coverage_x": 1.05,
+   "districts_short": 174,
+   "pct_cars_in_short_districts": 55.3,
+   "sum_of_gaps_GW": 1.36,
+   "of_them_HQ_flagged": 5
+  },
+  {
+   "row": "5 2030 build, v2",
+   "need_GW": 9.04,
+   "supply_GW": 16.62,
+   "coverage_x": 1.84,
+   "districts_short": 44,
+   "pct_cars_in_short_districts": 14.9,
+   "sum_of_gaps_GW": 0.29,
+   "of_them_HQ_flagged": 1
+  }
+ ],
+ "sensitivity": [
+  {
+   "case": "default (Bass, build)",
+   "districts_short": 42,
+   "sum_of_gaps_GW": 0.31
+  },
+  {
+   "case": "electric fleet: curve: linear",
+   "districts_short": 27,
+   "sum_of_gaps_GW": 0.16
+  },
+  {
+   "case": "electric fleet: curve: gompertz",
+   "districts_short": 41,
+   "sum_of_gaps_GW": 0.28
+  },
+  {
+   "case": "electric fleet: curve: logistic",
+   "districts_short": 57,
+   "sum_of_gaps_GW": 0.41
+  },
+  {
+   "case": "electric fleet: Bass, ceiling 90%",
+   "districts_short": 42,
+   "sum_of_gaps_GW": 0.3
+  },
+  {
+   "case": "electric fleet: exit rate 7.5%",
+   "districts_short": 51,
+   "sum_of_gaps_GW": 0.36
+  },
+  {
+   "case": "electric fleet: exit rate 11%",
+   "districts_short": 34,
+   "sum_of_gaps_GW": 0.26
+  },
+  {
+   "case": "electric fleet: market 2.6 million",
+   "districts_short": 30,
+   "sum_of_gaps_GW": 0.21
+  },
+  {
+   "case": "plug-in hybrids: low",
+   "districts_short": 36,
+   "sum_of_gaps_GW": 0.27
+  },
+  {
+   "case": "plug-in hybrids: high",
+   "districts_short": 51,
+   "sum_of_gaps_GW": 0.36
+  },
+  {
+   "case": "AFIR at 1.1 kW per electric car",
+   "districts_short": 27,
+   "sum_of_gaps_GW": 0.17
+  },
+  {
+   "case": "build pace halved",
+   "districts_short": 83,
+   "sum_of_gaps_GW": 0.6
+  },
+  {
+   "case": "build pace +50%",
+   "districts_short": 27,
+   "sum_of_gaps_GW": 0.18
+  },
+  {
+   "case": "no new chargers (frozen)",
+   "districts_short": 173,
+   "sum_of_gaps_GW": 1.37
+  }
+ ],
+ "top10": [
+  {
+   "code": "06437",
+   "name": "Odenwaldkreis",
+   "need_kw_3": 9816.138,
+   "supply_kw_3": 3730.0,
+   "ratio_3": 0.38,
+   "hq_flag": false
+  },
+  {
+   "code": "08235",
+   "name": "Calw",
+   "need_kw_3": 23943.929,
+   "supply_kw_3": 10807.7,
+   "ratio_3": 0.451,
+   "hq_flag": false
+  },
+  {
+   "code": "06434",
+   "name": "Hochtaunuskreis",
+   "need_kw_3": 37458.653,
+   "supply_kw_3": 19069.7,
+   "ratio_3": 0.509,
+   "hq_flag": false
+  },
+  {
+   "code": "07338",
+   "name": "Rhein-Pfalz-Kreis",
+   "need_kw_3": 17749.235,
+   "supply_kw_3": 9313.0,
+   "ratio_3": 0.525,
+   "hq_flag": false
+  },
+  {
+   "code": "10044",
+   "name": "Saarlouis",
+   "need_kw_3": 19634.458,
+   "supply_kw_3": 10357.2,
+   "ratio_3": 0.528,
+   "hq_flag": false
+  },
+  {
+   "code": "07336",
+   "name": "Kusel",
+   "need_kw_3": 5604.596,
+   "supply_kw_3": 3139.0,
+   "ratio_3": 0.56,
+   "hq_flag": false
+  },
+  {
+   "code": "06413",
+   "name": "Offenbach am Main (city)",
+   "need_kw_3": 11437.191,
+   "supply_kw_3": 6789.0,
+   "ratio_3": 0.594,
+   "hq_flag": false
+  },
+  {
+   "code": "08417",
+   "name": "Zollernalbkreis",
+   "need_kw_3": 20792.387,
+   "supply_kw_3": 12601.0,
+   "ratio_3": 0.606,
+   "hq_flag": false
+  },
+  {
+   "code": "09162",
+   "name": "München (city)",
+   "need_kw_3": 249655.05,
+   "supply_kw_3": 151320.5,
+   "ratio_3": 0.606,
+   "hq_flag": true
+  },
+  {
+   "code": "03458",
+   "name": "Oldenburg",
+   "need_kw_3": 16445.371,
+   "supply_kw_3": 10391.0,
+   "ratio_3": 0.632,
+   "hq_flag": false
+  }
+ ]
+}
