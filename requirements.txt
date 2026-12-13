@@ -1,0 +1,7 @@
+pandas
+numpy
+geopandas
+shapely
+scipy
+matplotlib
+openpyxl
