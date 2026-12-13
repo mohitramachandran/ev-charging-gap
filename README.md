@@ -15,7 +15,7 @@ Does Germany have enough public charging power for the electric cars it expects 
 | `figures/` | Charts used in the deck and report |
 | `model/` | Excel model with live formulas (change the assumptions, see the results move) |
 | `reports/` | Executive summary, methodology report(PDF), slide deck (PPT) |
-| `docs/` | The interactive district map (GitHub Pages) and the sources log |
+| `docs/` | The website (GitHub Pages) and the sources log |
 
 ## Method in four lines
 
